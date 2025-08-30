@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karang Taruna Desa Bojongloa</title>
+  <meta name="description" content="Website resmi Karang Taruna Desa: informasi kegiatan, program kerja, berita, dan kontak."/>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Logo Karang Taruna" width="40" height="40" />
+        <span class="brand-title">Karang Taruna Desa <strong>Bojongloa</strong></span>
+      </div>
+      <nav class="nav" aria-label="Navigasi utama">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Buka menu">☰</button>
+        <ul class="nav-list">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#kegiatan">Kegiatan</a></li>
+          <li><a href="#pengurus">Pengurus</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="beranda" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Aktif, Kreatif, dan Gotong Royong</h1>
+          <p>Wadah pengembangan generasi muda desa melalui kegiatan sosial, olahraga, kewirausahaan, dan pendidikan.</p>
+          <div class="cta">
+            <a class="btn primary" href="#program">Lihat Program</a>
+            <a class="btn" href="#kontak">Gabung Relawan</a>
+          </div>
+          <ul class="stats" aria-label="Statistik singkat">
+            <li><strong id="statKegiatan">0</strong><span>Kegiatan/Tahun</span></li>
+            <li><strong id="statRelawan">0</strong><span>Relawan Aktif</span></li>
+            <li><strong id="statDana">0</strong><span>Donasi Tersalurkan</span></li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="card">
+            <h3>Kegiatan Terdekat</h3>
+            <ul id="agendaMini"></ul>
+            <a class="link" href="#kegiatan">Lihat semua agenda →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Tentang Kami</h2>
+          <p>Karang Taruna Desa Bojongloa adalah organisasi sosial kepemudaan yang bergerak di bidang pengembangan potensi generasi muda di tingkat desa. Kami memfasilitasi kegiatan pendidikan, olahraga, seni dan budaya, serta kepedulian sosial.</p>
+          <ul class="checklist">
+            <li>Transparan dan akuntabel</li>
+            <li>Berjejaring dengan komunitas & UMKM lokal</li>
+            <li>Berbasis partisipasi warga</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Visi & Misi</h3>
+          <p><strong>Visi:</strong> Pemuda berdaya, desa berjaya.</p>
+          <p><strong>Misi:</strong></p>
+          <ol>
+            <li>Meningkatkan kapasitas pemuda melalui pelatihan.</li>
+            <li>Mendorong kewirausahaan sosial dan UMKM.</li>
+            <li>Memperkuat budaya gotong royong dan kepedulian lingkungan.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section bg-soft">
+      <div class="container">
+        <h2>Program Unggulan</h2>
+        <div id="programGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="kegiatan" class="section">
+      <div class="container">
+        <h2>Agenda & Dokumentasi</h2>
+        <div class="two-col">
+          <div>
+            <h3>Agenda Terdekat</h3>
+            <ul id="agendaList" class="agenda"></ul>
+          </div>
+          <div>
+            <h3>Galeri Foto</h3>
+            <div id="gallery" class="gallery" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+      <dialog id="lightbox">
+        <img id="lightboxImg" alt="Foto kegiatan" />
+        <form method="dialog">
+          <button class="btn">Tutup</button>
+        </form>
+      </dialog>
+    </section>
+
+    <section id="pengurus" class="section bg-soft">
+      <div class="container">
+        <h2>Struktur Pengurus</h2>
+        <div id="pengurusGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="berita" class="section">
+      <div class="container">
+        <h2>Berita & Pengumuman</h2>
+        <div id="beritaList" class="list"></div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section bg-soft">
+      <div class="container">
+        <h2>Kontak & Dukungan</h2>
+        <div class="two-col">
+          <form id="contactForm" class="card" aria-label="Formulir kontak">
+            <label>Nama
+              <input required name="nama" placeholder="Nama lengkap" />
+            </label>
+            <label>Email
+              <input required type="email" name="email" placeholder="email@contoh.com" />
+            </label>
+            <label>Pesan
+              <textarea required name="pesan" rows="4" placeholder="Tulis pesan Anda..."></textarea>
+            </label>
+            <button class="btn primary" type="submit">Kirim</button>
+            <p id="formStatus" class="muted" role="status" aria-live="polite"></p>
+          </form>
+          <div>
+            <div class="card">
+              <h3>Alamat Sekretariat</h3>
+              <p>Jl. Desa No. 1, Bojongloa, Indonesia</p>
+              <p>Jam layanan: Senin–Jumat 09.00–16.00 WIB</p>
+            </div>
+            <div class="card">
+              <h3>Dukungan / Donasi</h3>
+              <p>Ingin mendukung kegiatan kami? Hubungi bendahara atau transfer ke Rek. 123456789 (Bank BUMDes).</p>
+              <a class="btn" href="#kontak">Hubungi Kami</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karang Taruna Desa Bojongloa. Dibuat dengan ❤️ oleh pemuda desa.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="YouTube">YouTube</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
